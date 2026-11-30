@@ -86,6 +86,17 @@
  <!-- <img width="90%" src="https://github.com/DenverCoder1/github-readme-streak-stats/raw/master/docs/demo/rounded_box.svg" /> -->
 </div>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/arjun2066/arjun2066/output/github-snake-dark.svg" />
+
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/arjun2066/arjun2066/output/github-snake.svg" />
+
+  <img alt="GitHub Contribution Snake"
+    src="https://raw.githubusercontent.com/arjun2066/arjun2066/output/github-snake.svg" />
+</picture>
+
 <div align="center">
   <h2>💡 LeetCode Stats</h2>
 
