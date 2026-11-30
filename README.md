@@ -70,12 +70,12 @@
 <div align="center">
   <h2>📊 GitHub Stats</h2>
 
- 
-  <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=backend-glitch&theme=default" />
+[![GitHub Streak](https://streak-stats.demolab.com/?user=arjun2066)](https://git.io/streak-stats)
+
 
   <br/><br/>
 
-  <img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=backend-glitch&theme=github-light" />
+  <img width="90%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=arjun2066&bg_color=black" alt="GitHub Activity Graph" />
 
   <div align="center">
  <!-- <img width="90%" src="https://github.com/DenverCoder1/github-readme-streak-stats/raw/master/docs/demo/rounded_box.svg" /> -->
@@ -84,7 +84,7 @@
 <div align="center">
   <h2>💡 LeetCode Stats</h2>
 
- <img src="https://leetcard.jacoblin.cool/BifH1TRfIz?theme=light&ext=contest&site=global" />
+![LeetCode Stats](https://leetcard.jacoblin.cool/arjunverma07?theme=light&ext=contest)
 
 </div>
 
