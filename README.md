@@ -96,7 +96,12 @@
 <div align="center">
   <h2>💡 LeetCode Stats</h2>
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/arjunverma07?ext=contest&theme=tokyonight&hide_border=true)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/arjunverma07?ext=contest&theme=tokyonight&hide_border=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://jacoblin.cool" />
+  <img alt="LeetCode Stats" src="https://leetcard.jacoblin.cool/arjunverma07?ext=contest&theme=tokyonight&hide_border=true" />
+</picture>
+
 
 </div>
 
