@@ -1,6 +1,15 @@
 <!-- <h1 align="center">ARJUN VERMA</h1>
 <h3 align="center">CS Student • Web Developer • Backend Learner</h3> -->
 <p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=shark&color=0:1E90FF,100:8A2BE2&height=200&section=header&text=Arjun%20Verma&fontWeight=300&fontSize=50&fontColor=ffffff&fontAlignY=45&descSize=18&descAlignY=65&animation=twinkling"
+    width="100%"
+    alt="Arjun Verma"
+  />
+</p>
+
+
+<p align="center">
   <img src="arjun-verma-github-banner.svg"
        alt="Arjun Verma - Software Developer"
        width="100%">
@@ -195,4 +204,14 @@
   <h2>⚡ Quote</h2>
   <i>"Consistency beats talent when talent doesn’t stay consistent."</i>
 </div>
+
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:1E90FF,100:8A2BE2&height=180&section=footer&text=Thanks%20for%20visiting!&fontSize=30&fontColor=ffffff&fontAlignY=65"
+    width="100%"
+    alt="Thanks for visiting"
+  />
+</p>
+
+
 
