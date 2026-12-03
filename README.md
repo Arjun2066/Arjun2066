@@ -184,60 +184,83 @@
 <h2 align="center">🤝 Open Source Contributions</h2>
 
 <p align="center">
-  Contributing to open-source projects, collaborating with maintainers,
-  and learning through real-world software engineering.
+  Actively participating in open-source communities, collaborating
+  with maintainers, and contributing to real-world software projects.
 </p>
 
 <table>
   <tr>
     <td width="100%" valign="top">
 <h3>⚡ Claude Bulkhead — Kilo Code Agent Tracking</h3>
-<p>Implemented Kilo Code CLI detection and added supporting tests and documentation.</p>
+<p>Implemented Kilo Code CLI detection in the agent tracking system, including supporting tests and documentation.</p>
 <p><b>Tech:</b> JavaScript • Node.js</p>
+<p><b>PR:</b> #26</p>
 <p><b>Status:</b> Merged ✅</p>
-<a href="https://github.com/dooly6276/claude-bulkhead/pull/26">View PR #26</a>
+<a href="https://github.com/dooly6276/claude-bulkhead/pull/26">View Pull Request</a>
     </td>
   </tr>
+
   <tr>
     <td width="100%" valign="top">
-<h3>🧮 TheAlgorithms/JavaScript</h3>
-<p>Explored contributing algorithm implementations and improvements to a community-driven algorithms repository.</p>
-<p><b>Focus:</b> JavaScript • Algorithms • Data Structures</p>
-<p><b>Status:</b> Contribution details to verify</p>
-<a href="https://github.com/TheAlgorithms/JavaScript">Repository</a>
+<h3>🌱 First Contributions — Contributor Recognition</h3>
+<p>Made my first open-source contribution by adding my name to the project's Contributors list.</p>
+<ul>
+  <li>Created a dedicated contribution branch.</li>
+  <li>Submitted a focused one-line documentation change.</li>
+  <li>Successfully completed the pull request and merge workflow.</li>
+</ul>
+<p><b>Contribution:</b> Contributors.md</p>
+<p><b>PR:</b> #129187</p>
+<p><b>Status:</b> Merged ✅</p>
+<a href="https://github.com/firstcontributions/first-contributions/pull/129187">View Pull Request</a>
     </td>
   </tr>
+
   <tr>
     <td width="100%" valign="top">
-<h3>📚 SkillHawk — MC-012</h3>
-<p>Contributed to technical documentation following the project's contribution guidelines.</p>
-<p><b>Focus:</b> Documentation</p>
-<p><b>Status:</b> PR Open 🔍</p>
+<h3>📚 SkillHawk — MC-012 Documentation</h3>
+<p>Worked on a documentation contribution for the SkillHawk project, following its existing contribution conventions.</p>
+<p><b>Contribution Area:</b> Technical Documentation</p>
+<p><b>Status:</b> Pull Request Open 🔍</p>
     </td>
   </tr>
+
   <tr>
     <td width="100%" valign="top">
 <h3>⚡ Productivity — API Input Validation</h3>
-<p>Implemented reusable API validation middleware for daily records and goal management endpoints.</p>
+<p>Implemented API input validation for daily records and goal management endpoints in a Node.js application.</p>
 <ul>
-  <li>Nested object and numeric field validation.</li>
-  <li>ISO 8601 date and history query validation.</li>
-  <li>Structured HTTP 400 error responses.</li>
-  <li>Automated validation tests.</li>
+  <li>Created reusable validation middleware using express-validator.</li>
+  <li>Validated nested daily task objects and goal inputs.</li>
+  <li>Added ISO 8601 date and history query validation.</li>
+  <li>Implemented structured HTTP 400 validation responses.</li>
+  <li>Added automated validation tests.</li>
+  <li>Updated README with validation rules and examples.</li>
 </ul>
 <p><b>Tech:</b> JavaScript • Node.js • Express • express-validator</p>
 <p><b>Tests:</b> 21 passing</p>
-<p><b>Status:</b> PR Open 🔍</p>
-<a href="https://github.com/CopperFlame14/productivity/pull/9">View PR #9</a>
+<p><b>PR:</b> #9</p>
+<p><b>Status:</b> Pull Request Open 🔍</p>
+<a href="https://github.com/CopperFlame14/productivity/pull/9">View Pull Request</a>
     </td>
   </tr>
+
   <tr>
     <td width="100%" valign="top">
-<h3>🌱 First Contributions</h3>
-<p>Participated in the beginner-friendly open-source contribution workflow and explored collaborative development practices.</p>
-<p><b>Focus:</b> Git • GitHub • Pull Requests • Collaboration</p>
-<p><b>Status:</b> Contribution details to verify</p>
-<a href="https://github.com/firstcontributions/first-contributions">Repository</a>
+<h3>🧮 TheAlgorithms/JavaScript — PowerSort</h3>
+<p>Proposed PowerSort, a modern stable and adaptive sorting algorithm, as a new addition to the repository's Sorts collection.</p>
+<ul>
+  <li>Researched the algorithm and checked for existing implementations.</li>
+  <li>Created a feature proposal with implementation and testing plans.</li>
+  <li>Specified JavaScript implementation and Vitest unit test requirements.</li>
+  <li>Coordinated with another contributor who volunteered to implement the issue.</li>
+</ul>
+<p><b>Focus:</b> JavaScript • Algorithms • Sorting • Open-source collaboration</p>
+<p><b>Issue:</b> #2042</p>
+<p><b>Status:</b> Issue Open / Implementation by another contributor</p>
+<a href="https://github.com/TheAlgorithms/JavaScript/issues/2042">View Issue #2042</a>
+<br/>
+<a href="https://github.com/TheAlgorithms/JavaScript/pull/2044">View Implementation PR #2044</a>
     </td>
   </tr>
 </table>
@@ -245,7 +268,7 @@
 <br/>
 
 <p align="center">
-  <i>Learning by building, contributing, and collaborating.</i>
+  <i>Building in public. Learning through collaboration. Contributing to open source.</i>
 </p>
 
 
