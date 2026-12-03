@@ -118,58 +118,136 @@
 
 <br/>
 
+
 <!-- ========================================================== -->
-<!-- CARD 4 — PROJECTS -->
+<!-- FEATURED PROJECTS -->
 <!-- ========================================================== -->
-<div align="center">
-  <!-- <img width="90%" src="https://github.com/DenverCoder1/github-readme-streak-stats/raw/master/docs/demo/rounded_box.svg" /> -->
-</div>
 
-<div align="center">
-  <h2>🚀 Featured Projects</h2>
+<h2 align="center">🚀 Featured Projects</h2>
 
-  <!-- PROJECT 1 -->
-  <div style="border: 1px solid #e1e4e8; border-radius: 10px; padding: 16px; width: 80%; margin-bottom: 15px;">
-    <h3>📁 Portfolio Website</h3>
-    <p>Modern, responsive personal portfolio built with HTML, CSS, JS.</p>
-    <em>Tech: HTML • CSS • JavaScript</em><br/>
-     <p>Status : DONE ✅.</p>
-    🔗 <b>https://backend-glitch.github.io/WEB_PROJECT/</b>
-  </div>
+<p align="center">
+  A collection of projects I've built while exploring software development,
+  problem-solving, and engineering.
+</p>
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🌐 Portfolio Website</h3>
+      <p>A responsive personal portfolio showcasing my work and web development skills.</p>
+      <p><b>Tech Stack:</b> HTML • CSS • JavaScript</p>
+      <p><b>Status:</b> Completed ✅</p>
+      <p>
+        <a href="https://backend-glitch.github.io/WEB_PROJECT/">Live Demo</a> ·
+        <a href="https://github.com/backend-glitch/WEB_PROJECT">Source Code</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">📇 Contacts Manager</h3>
+      <p>A contact management application implementing CRUD operations and data handling.</p>
+      <p><b>Tech Stack:</b> Python • Pandas • MySQL</p>
+      <p><b>Status:</b> Completed ✅</p>
+      <p>
+        <a href="https://github.com/backend-glitch/PROJECT_5">View Repository</a>
+      </p>
+    </td>
+  </tr>
 
-  <!-- PROJECT 2 -->
-  <div style="border: 1px solid #e1e4e8; border-radius: 10px; padding: 16px; width: 80%; margin-bottom: 15px;">
-    <h3>Contacts Manager 👨‍💻</h3>
-    <p>CRUD operations</p>
-    <em>Tech: Pandas MySql Kaggle</em><br/>
-     <p>Status : DONE✅</p>
-    🔗 <b>https://github.com/backend-glitch/PROJECT_5</b>
-  </div>
-
-    <!-- PROJECT 3 -->
-  <div style="border: 1px solid #e1e4e8; border-radius: 10px; padding: 16px; width: 80%; margin-bottom: 15px;">
-    <h3>Components LIB - License publishing 👨‍💻</h3>
-    <p>contains html,css,jss ready-made components</p>
-    <em>react node git</em><br/>
-    🔗 <b>https://github.com/backend-glitch/LI-COMPO/</b>
-     <p>Status : Upcoming 🔜</p>
-  </div>
-
-     <!-- PROJECT 4 -->
-  <div style="border: 1px solid #e1e4e8; border-radius: 10px; padding: 16px; width: 80%; margin-bottom: 15px;">
-    <h3>Multi-contribution Graph 👨‍💻</h3>
-    <p>Github component for displaying teams menbers graphs</p>
-    <em>github git js node apis</em><br/>
-     <p>Status:Upcoming🔜</p>
-    🔗 <b>https://github.com/backend-glitch/IDEA-COMPO/</b>
-  </div>
-
- 
-  
-</div>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🧩 Components Library</h3>
+      <p>A collection of reusable frontend components designed to simplify UI development, with plans for publishing and distribution.</p>
+      <p><b>Tech Stack:</b> React • JavaScript • Node.js</p>
+      <p><b>Status:</b> Upcoming 🔜</p>
+      <p>
+        <a href="https://github.com/backend-glitch/LI-COMPO">View Repository</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">📊 Multi-Contribution Graph</h3>
+      <p>A GitHub component concept for visualizing contribution activity across multiple team members.</p>
+      <p><b>Tech Stack:</b> JavaScript • Node.js • GitHub API</p>
+      <p><b>Status:</b> Upcoming 🔜</p>
+      <p>
+        <a href="https://github.com/backend-glitch/IDEA-COMPO">View Repository</a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 <br/>
+
+<!-- ========================================================== -->
+<!-- OPEN SOURCE CONTRIBUTIONS -->
+<!-- ========================================================== -->
+
+<h2 align="center">🤝 Open Source Contributions</h2>
+
+<p align="center">
+  Contributing to open-source projects, collaborating with maintainers,
+  and learning through real-world software engineering.
+</p>
+
+<table>
+  <tr>
+    <td width="100%" valign="top">
+<h3>⚡ Claude Bulkhead — Kilo Code Agent Tracking</h3>
+<p>Implemented Kilo Code CLI detection and added supporting tests and documentation.</p>
+<p><b>Tech:</b> JavaScript • Node.js</p>
+<p><b>Status:</b> Merged ✅</p>
+<a href="https://github.com/dooly6276/claude-bulkhead/pull/26">View PR #26</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="100%" valign="top">
+<h3>🧮 TheAlgorithms/JavaScript</h3>
+<p>Explored contributing algorithm implementations and improvements to a community-driven algorithms repository.</p>
+<p><b>Focus:</b> JavaScript • Algorithms • Data Structures</p>
+<p><b>Status:</b> Contribution details to verify</p>
+<a href="https://github.com/TheAlgorithms/JavaScript">Repository</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="100%" valign="top">
+<h3>📚 SkillHawk — MC-012</h3>
+<p>Contributed to technical documentation following the project's contribution guidelines.</p>
+<p><b>Focus:</b> Documentation</p>
+<p><b>Status:</b> PR Open 🔍</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="100%" valign="top">
+<h3>⚡ Productivity — API Input Validation</h3>
+<p>Implemented reusable API validation middleware for daily records and goal management endpoints.</p>
+<ul>
+  <li>Nested object and numeric field validation.</li>
+  <li>ISO 8601 date and history query validation.</li>
+  <li>Structured HTTP 400 error responses.</li>
+  <li>Automated validation tests.</li>
+</ul>
+<p><b>Tech:</b> JavaScript • Node.js • Express • express-validator</p>
+<p><b>Tests:</b> 21 passing</p>
+<p><b>Status:</b> PR Open 🔍</p>
+<a href="https://github.com/CopperFlame14/productivity/pull/9">View PR #9</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="100%" valign="top">
+<h3>🌱 First Contributions</h3>
+<p>Participated in the beginner-friendly open-source contribution workflow and explored collaborative development practices.</p>
+<p><b>Focus:</b> Git • GitHub • Pull Requests • Collaboration</p>
+<p><b>Status:</b> Contribution details to verify</p>
+<a href="https://github.com/firstcontributions/first-contributions">Repository</a>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<p align="center">
+  <i>Learning by building, contributing, and collaborating.</i>
+</p>
+
 
 <!-- ========================================================== -->
 <!-- CARD 5 — CONTACT -->
