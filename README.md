@@ -119,6 +119,7 @@
 <br/>
 
 
+
 <!-- ========================================================== -->
 <!-- FEATURED PROJECTS -->
 <!-- ========================================================== -->
@@ -138,8 +139,8 @@
       <p><b>Tech Stack:</b> HTML • CSS • JavaScript</p>
       <p><b>Status:</b> Completed ✅</p>
       <p>
-        <a href="https://backend-glitch.github.io/WEB_PROJECT/">Live Demo</a> ·
-        <a href="https://github.com/backend-glitch/WEB_PROJECT">Source Code</a>
+        <a href="https://Arjun2066.github.io/WEB_PROJECT/">Live Demo</a> ·
+        <a href="https://github.com/Arjun2066/WEB_PROJECT">Source Code</a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -148,7 +149,7 @@
       <p><b>Tech Stack:</b> Python • Pandas • MySQL</p>
       <p><b>Status:</b> Completed ✅</p>
       <p>
-        <a href="https://github.com/backend-glitch/PROJECT_5">View Repository</a>
+        <a href="https://github.com/Arjun2066/PROJECT_5">View Repository</a>
       </p>
     </td>
   </tr>
@@ -160,7 +161,7 @@
       <p><b>Tech Stack:</b> React • JavaScript • Node.js</p>
       <p><b>Status:</b> Upcoming 🔜</p>
       <p>
-        <a href="https://github.com/backend-glitch/LI-COMPO">View Repository</a>
+        <a href="https://github.com/Arjun2066/LI-COMPO">View Repository</a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -169,13 +170,14 @@
       <p><b>Tech Stack:</b> JavaScript • Node.js • GitHub API</p>
       <p><b>Status:</b> Upcoming 🔜</p>
       <p>
-        <a href="https://github.com/backend-glitch/IDEA-COMPO">View Repository</a>
+        <a href="https://github.com/Arjun2066/IDEA-COMPO">View Repository</a>
       </p>
     </td>
   </tr>
 </table>
 
 <br/>
+
 
 <!-- ========================================================== -->
 <!-- OPEN SOURCE CONTRIBUTIONS -->
