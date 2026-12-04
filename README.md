@@ -218,13 +218,43 @@
 
   <tr>
     <td width="100%" valign="top">
-<h3>📚 SkillHawk — MC-012 Documentation</h3>
-<p>Worked on a documentation contribution for the SkillHawk project, following its existing contribution conventions.</p>
-<p><b>Contribution Area:</b> Technical Documentation</p>
+<h3>📚 SkillHawk — MC-012 Community Tip</h3>
+<p>Contributed a community tip to SkillHawk by adding the SKILL.md trust-boundary guidance.</p>
+<ul>
+  <li>Added the MC-012 trust-boundary community tip.</li>
+  <li>Ensured the JSON file follows the required schema and format.</li>
+  <li>Passed micro-contribution validation for file count, task/category schema, and content safety.</li>
+  <li>Linked the contribution to the original issue.</li>
+</ul>
+<p><b>Contribution Area:</b> Documentation • Community Knowledge</p>
+<p><b>PR:</b> #298</p>
+<p><b>Related Issue:</b> #285</p>
+<p><b>Validation:</b> Micro-contribution checks passed ✅</p>
 <p><b>Status:</b> Pull Request Open 🔍</p>
+<a href="https://github.com/Berserk-hub150/SkillHawk/pull/298">View Pull Request</a>
     </td>
   </tr>
+  
 
+  <tr>
+    <td width="100%" valign="top">
+<h3>📋 Open-Agents — Copy System Prompt Button</h3>
+<p>Added a Copy button to the System Prompt section of the Prompt Playground, allowing users to copy the current prompt directly to their clipboard.</p>
+<ul>
+  <li>Implemented clipboard functionality for the system prompt.</li>
+  <li>Added temporary "Copied" feedback after successful copying.</li>
+  <li>Included an accessible aria-label for the button.</li>
+  <li>Disabled the button when the system prompt is empty.</li>
+  <li>Added tests for clipboard functionality, feedback, and empty prompts.</li>
+</ul>
+<p><b>Tech:</b> JavaScript • Frontend Development • Clipboard API • Testing</p>
+<p><b>Tests:</b> 3 focused tests passing</p>
+<p><b>PR:</b> #2715</p>
+<p><b>Related Issue:</b> #2704</p>
+<p><b>Status:</b> Pull Request Open 🔍</p>
+<a href="https://github.com/DivyashreeR008/Open-Agents/pull/2715">View Pull Request</a>
+    </td>
+  </tr>
   <tr>
     <td width="100%" valign="top">
 <h3>⚡ Productivity — API Input Validation</h3>
@@ -263,6 +293,8 @@
 <a href="https://github.com/TheAlgorithms/JavaScript/pull/2044">View Implementation PR #2044</a>
     </td>
   </tr>
+
+  
 </table>
 
 <br/>
