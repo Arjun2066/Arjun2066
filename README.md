@@ -202,6 +202,18 @@
     </td>
   </tr>
 
+<tr>
+  <td width="100%" valign="top">
+    <h3>🎬 unslop-anything — Animate.css Entrance Detection</h3>
+    <p>Extended the <code>entrance-everywhere</code> rule to detect repeated directional entrance animations from Animate.css v3 and v4, including WOW.js. Added regression tests for detection thresholds and static animation exclusions.</p>
+    <p><b>Tech:</b> JavaScript • Node.js • Regex</p>
+    <p><b>Issue:</b> #790</p>
+    <p><b>PR:</b> #816</p>
+    <p><b>Status:</b> Merged ✅</p>
+    <a href="https://github.com/erkamyaman/unslop-anything/pull/816">View Pull Request</a>
+  </td>
+</tr>
+
   <tr>
     <td width="100%" valign="top">
 <h3>🌱 First Contributions — Contributor Recognition</h3>
