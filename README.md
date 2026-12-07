@@ -214,7 +214,52 @@
   </td>
 </tr>
 
-  <tr>
+<tr>
+  <td width="100%" valign="top">
+<h3>🤖 Open-Agents — Copy System Prompt Button</h3>
+<p>Added a Copy button to the System Prompt section of the Prompt Playground, allowing users to copy an agent's system prompt directly to their clipboard.</p>
+<ul>
+  <li>Implemented clipboard functionality using the existing clipboard helper.</li>
+  <li>Added temporary "Copied" feedback after successful copying.</li>
+  <li>Included an accessible aria-label for the button.</li>
+  <li>Disabled the button when the system prompt is empty.</li>
+  <li>Added tests covering clipboard functionality, feedback, and empty prompts.</li>
+</ul>
+<p><b>Tech:</b> JavaScript • Frontend Development • Clipboard API • React • Testing</p>
+<p><b>Tests:</b> 3 focused tests passing</p>
+<p><b>PR:</b> #2715</p>
+<p><b>Related Issue:</b> #2704</p>
+<p><b>Status:</b> Pull Request Merged ✅</p>
+<a href="https://github.com/DivyashreeR008/Open-Agents/pull/2715">View Pull Request</a>
+  </td>
+</tr>
+<tr>
+  <td width="100%" valign="top">
+
+
+<tr>
+  <td width="100%" valign="top">
+<h3>🪭 Japanese Cultural Etiquette — Escalator Usage Tip</h3>
+<p>Contributed a new Japanese cultural etiquette tip covering escalator usage, helping learners understand regional customs and appropriate behavior in public spaces.</p>
+<ul>
+  <li>Added an etiquette entry for escalator usage in Japanese.</li>
+  <li>Included recommended behavior based on local regional rules.</li>
+  <li>Added guidance on avoiding blocking both sides of the escalator.</li>
+  <li>Included a note highlighting regional differences in escalator etiquette.</li>
+  <li>Updated the existing JSON content structure.</li>
+</ul>
+<p><b>Tech:</b> JSON • Open Source Contribution • Data Formatting</p>
+<p><b>Commit:</b> 5e22b8a</p>
+<p><b>Related Issue:</b> #35131</p>
+<p><b>Task:</b> #35132</p>
+<p><b>Status:</b> Completed ✅</p>
+<a href="https://github.com/OWNER/REPO/issues/35132">View Contribution</a>
+  </td>
+</tr>
+<tr>
+  <td width="100%" valign="top">
+
+ <tr>
     <td width="100%" valign="top">
 <h3>🌱 First Contributions — Contributor Recognition</h3>
 <p>Made my first open-source contribution by adding my name to the project's Contributors list.</p>
@@ -229,7 +274,7 @@
 <a href="https://github.com/firstcontributions/first-contributions/pull/129187">View Pull Request</a>
     </td>
   </tr>
-
+  
   <tr>
     <td width="100%" valign="top">
 <h3>📚 SkillHawk — MC-012 Community Tip</h3>
@@ -246,46 +291,6 @@
 <p><b>Validation:</b> Micro-contribution checks passed ✅</p>
 <p><b>Status:</b> Pull Request Open 🔍</p>
 <a href="https://github.com/Berserk-hub150/SkillHawk/pull/298">View Pull Request</a>
-    </td>
-  </tr>
-  
-
-  <tr>
-    <td width="100%" valign="top">
-<h3>📋 Open-Agents — Copy System Prompt Button</h3>
-<p>Added a Copy button to the System Prompt section of the Prompt Playground, allowing users to copy the current prompt directly to their clipboard.</p>
-<ul>
-  <li>Implemented clipboard functionality for the system prompt.</li>
-  <li>Added temporary "Copied" feedback after successful copying.</li>
-  <li>Included an accessible aria-label for the button.</li>
-  <li>Disabled the button when the system prompt is empty.</li>
-  <li>Added tests for clipboard functionality, feedback, and empty prompts.</li>
-</ul>
-<p><b>Tech:</b> JavaScript • Frontend Development • Clipboard API • Testing</p>
-<p><b>Tests:</b> 3 focused tests passing</p>
-<p><b>PR:</b> #2715</p>
-<p><b>Related Issue:</b> #2704</p>
-<p><b>Status:</b> Pull Request Open 🔍</p>
-<a href="https://github.com/DivyashreeR008/Open-Agents/pull/2715">View Pull Request</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="100%" valign="top">
-<h3>⚡ Productivity — API Input Validation</h3>
-<p>Implemented API input validation for daily records and goal management endpoints in a Node.js application.</p>
-<ul>
-  <li>Created reusable validation middleware using express-validator.</li>
-  <li>Validated nested daily task objects and goal inputs.</li>
-  <li>Added ISO 8601 date and history query validation.</li>
-  <li>Implemented structured HTTP 400 validation responses.</li>
-  <li>Added automated validation tests.</li>
-  <li>Updated README with validation rules and examples.</li>
-</ul>
-<p><b>Tech:</b> JavaScript • Node.js • Express • express-validator</p>
-<p><b>Tests:</b> 21 passing</p>
-<p><b>PR:</b> #9</p>
-<p><b>Status:</b> Pull Request Open 🔍</p>
-<a href="https://github.com/CopperFlame14/productivity/pull/9">View Pull Request</a>
     </td>
   </tr>
 
