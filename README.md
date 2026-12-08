@@ -191,16 +191,17 @@
 </p>
 
 <table>
+
   <tr>
-    <td width="100%" valign="top">
-<h3>⚡ Claude Bulkhead — Kilo Code Agent Tracking</h3>
-<p>Implemented Kilo Code CLI detection in the agent tracking system, including supporting tests and documentation.</p>
-<p><b>Tech:</b> JavaScript • Node.js</p>
-<p><b>PR:</b> #26</p>
-<p><b>Status:</b> Merged ✅</p>
-<a href="https://github.com/dooly6276/claude-bulkhead/pull/26">View Pull Request</a>
-    </td>
-  </tr>
+  <td width="100%" valign="top">
+    <h3>⚡ Neo.mjs — Data Pipeline Comparison Export</h3>
+    <p>Added JSON comparison report downloads to the Data Pipeline example, exporting worker performance metadata, stage timings, and heartbeat metrics. Extended Playwright E2E tests to verify download behavior and failed-run preservation.</p>
+    <p><b>Tech:</b> JavaScript • Neo.mjs • Playwright</p>
+    <p><b>PR:</b> #23641</p>
+    <p><b>Status:</b> Merged ✅</p>
+    <a href="https://github.com/neomjs/neo/pull/23641">View Pull Request</a>
+  </td>
+</tr>
 
 <tr>
   <td width="100%" valign="top">
@@ -235,6 +236,17 @@
 </tr>
 <tr>
   <td width="100%" valign="top">
+
+  <tr>
+    <td width="100%" valign="top">
+<h3>⚡ Claude Bulkhead — Kilo Code Agent Tracking</h3>
+<p>Implemented Kilo Code CLI detection in the agent tracking system, including supporting tests and documentation.</p>
+<p><b>Tech:</b> JavaScript • Node.js</p>
+<p><b>PR:</b> #26</p>
+<p><b>Status:</b> Merged ✅</p>
+<a href="https://github.com/dooly6276/claude-bulkhead/pull/26">View Pull Request</a>
+    </td>
+  </tr>
 
 
 <tr>
@@ -274,7 +286,8 @@
 <a href="https://github.com/firstcontributions/first-contributions/pull/129187">View Pull Request</a>
     </td>
   </tr>
-  
+
+  <!--
   <tr>
     <td width="100%" valign="top">
 <h3>📚 SkillHawk — MC-012 Community Tip</h3>
@@ -312,7 +325,7 @@
 <a href="https://github.com/TheAlgorithms/JavaScript/pull/2044">View Implementation PR #2044</a>
     </td>
   </tr>
-
+-->
   
 </table>
 
@@ -337,8 +350,8 @@
 
   <p>
     📧 Email: <b>vineetaarjun123@gmail.com</b><br/>
-    💼 LinkedIn: <b>https://linkedin.com/in/arjun-verma</b><br/>
-    🚀 Leetcode : <b>https://leetcode.com/u/BifH1TRfIz/</b><br/>
+    💼 LinkedIn: <b>https://linkedin.com/in/arjun-verma-100a26393</b><br/>
+    🚀 Leetcode : <b>https://leetcode.com/u/Arjunverma07/</b><br/>
    
   </p>
 </div>
