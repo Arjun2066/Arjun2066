@@ -194,6 +194,17 @@
 
   <tr>
   <td width="100%" valign="top">
+    <a href="https://neomjs.com/badges/arjun2066-221595948/">
+  <img src="https://neomjs.com/badges/arjun2066-221595948/card.svg" alt="Neo.mjs Contributor Card"/>
+</a>
+
+<a href="https://neomjs.com/badges/arjun2066-221595948/">
+  <img src="https://neomjs.com/badges/arjun2066-221595948/plate.svg" alt="Neo.mjs Contributor Plate"/>
+</a>
+
+<a href="https://neomjs.com/badges/arjun2066-221595948/">
+  <img src="https://neomjs.com/badges/arjun2066-221595948/medal.svg" alt="Neo.mjs Contributor Medal"/>
+</a>
     <h3>⚡ Neo.mjs — Data Pipeline Comparison Export</h3>
     <p>Added JSON comparison report downloads to the Data Pipeline example, exporting worker performance metadata, stage timings, and heartbeat metrics. Extended Playwright E2E tests to verify download behavior and failed-run preservation.</p>
     <p><b>Tech:</b> JavaScript • Neo.mjs • Playwright</p>
