@@ -132,31 +132,29 @@
 </p>
 
 <table>
- <tr>
+
+  <tr>
   <td width="50%" valign="top">
-    <h3 align="center">🌐 Portfolio Website</h3>
-    <p>A responsive personal portfolio showcasing my work and web development skills.</p>
-    <p><b>Tech Stack:</b> HTML • CSS • JavaScript</p>
-    <p><b>Status:</b> Completed ✅</p>
+    <h3 align="center">🎮 Gachaport</h3>
+    <p>A gaming-inspired personal portfolio featuring an interactive UI, 3D environment, and an AI-powered assistant named Rice.</p>
+    <p><b>Tech Stack:</b> React • TypeScript • Vite • Three.js • Vercel</p>
+    <p><b>Status:</b> Live 🚀</p>
     <p align="center">
-      <a href="https://Arjun2066.github.io/WEB_PROJECT/">Live Demo</a> • 
-      <a href="https://github.com/Arjun2066/WEB_PROJECT">Source Code</a>
+      <a href="https://gachaport-tan.vercel.app/">Live Demo</a> •
+      <a href="https://github.com/Arjun2066/Gachaport">Source Code</a>
     </p>
   </td>
   <td width="50%" valign="top">
-    <h3 align="center">⭐ Gitstar</h3>
-    <p>A collection of dynamic GitHub README badges and web utilities, including countdown badges, gradient cards, profile cards, and customizable skill progress bars.</p>
-    <p><b>Tech Stack:</b> HTML • CSS • JavaScript • Vercel</p>
-    <p><b>Status:</b> Live 🚀</p>
+    <h3 align="center">🌊 FloodGuard AI</h3>
+    <p>An AI-powered flood monitoring and prediction project developed for the InnoHack hackathon.</p>
+    <p><b>Tech Stack:</b> Python • AI/ML</p>
+    <p><b>Status:</b> Hackathon Project 🏆</p>
     <p align="center">
-      <a href="https://gitstar-alpha.vercel.app/">Live Demo</a> • 
-      <a href="https://github.com/Arjun2066/Gitstar">Source Code</a>
+      <a href="https://github.com/Arjun2066/Innohack_hackathon">Source Code</a>
     </p>
   </td>
 </tr>
 
-
- 
 <tr>
   <td width="33%" valign="top">
     <h3 align="center">📝 NotesApp</h3>
@@ -182,6 +180,33 @@
 
 
 </tr>
+
+
+ <tr>
+  <td width="50%" valign="top">
+    <h3 align="center">🌐 Portfolio Website</h3>
+    <p>A responsive personal portfolio showcasing my work and web development skills.</p>
+    <p><b>Tech Stack:</b> HTML • CSS • JavaScript</p>
+    <p><b>Status:</b> Completed ✅</p>
+    <p align="center">
+      <a href="https://Arjun2066.github.io/WEB_PROJECT/">Live Demo</a> • 
+      <a href="https://github.com/Arjun2066/WEB_PROJECT">Source Code</a>
+    </p>
+  </td>
+  <td width="50%" valign="top">
+    <h3 align="center">⭐ Gitstar</h3>
+    <p>A collection of dynamic GitHub README badges and web utilities, including countdown badges, gradient cards, profile cards, and customizable skill progress bars.</p>
+    <p><b>Tech Stack:</b> HTML • CSS • JavaScript • Vercel</p>
+    <p><b>Status:</b> Live 🚀</p>
+    <p align="center">
+      <a href="https://gitstar-alpha.vercel.app/">Live Demo</a> • 
+      <a href="https://github.com/Arjun2066/Gitstar">Source Code</a>
+    </p>
+  </td>
+</tr>
+
+
+ 
 
 </table>
 
