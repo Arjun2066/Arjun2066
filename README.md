@@ -132,48 +132,57 @@
 </p>
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🌐 Portfolio Website</h3>
-      <p>A responsive personal portfolio showcasing my work and web development skills.</p>
-      <p><b>Tech Stack:</b> HTML • CSS • JavaScript</p>
-      <p><b>Status:</b> Completed ✅</p>
-      <p>
-        <a href="https://Arjun2066.github.io/WEB_PROJECT/">Live Demo</a> ·
-        <a href="https://github.com/Arjun2066/WEB_PROJECT">Source Code</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">📇 Contacts Manager</h3>
-      <p>A contact management application implementing CRUD operations and data handling.</p>
-      <p><b>Tech Stack:</b> Python • Pandas • MySQL</p>
-      <p><b>Status:</b> Completed ✅</p>
-      <p>
-        <a href="https://github.com/Arjun2066/PROJECT_5">View Repository</a>
-      </p>
-    </td>
-  </tr>
+ <tr>
+  <td width="50%" valign="top">
+    <h3 align="center">🌐 Portfolio Website</h3>
+    <p>A responsive personal portfolio showcasing my work and web development skills.</p>
+    <p><b>Tech Stack:</b> HTML • CSS • JavaScript</p>
+    <p><b>Status:</b> Completed ✅</p>
+    <p align="center">
+      <a href="https://Arjun2066.github.io/WEB_PROJECT/">Live Demo</a> • 
+      <a href="https://github.com/Arjun2066/WEB_PROJECT">Source Code</a>
+    </p>
+  </td>
+  <td width="50%" valign="top">
+    <h3 align="center">⭐ Gitstar</h3>
+    <p>A collection of dynamic GitHub README badges and web utilities, including countdown badges, gradient cards, profile cards, and customizable skill progress bars.</p>
+    <p><b>Tech Stack:</b> HTML • CSS • JavaScript • Vercel</p>
+    <p><b>Status:</b> Live 🚀</p>
+    <p align="center">
+      <a href="https://gitstar-alpha.vercel.app/">Live Demo</a> • 
+      <a href="https://github.com/Arjun2066/Gitstar">Source Code</a>
+    </p>
+  </td>
+</tr>
 
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🧩 Components Library</h3>
-      <p>A collection of reusable frontend components designed to simplify UI development, with plans for publishing and distribution.</p>
-      <p><b>Tech Stack:</b> React • JavaScript • Node.js</p>
-      <p><b>Status:</b> Upcoming 🔜</p>
-      <p>
-        <a href="https://github.com/Arjun2066/LI-COMPO">View Repository</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">📊 Multi-Contribution Graph</h3>
-      <p>A GitHub component concept for visualizing contribution activity across multiple team members.</p>
-      <p><b>Tech Stack:</b> JavaScript • Node.js • GitHub API</p>
-      <p><b>Status:</b> Upcoming 🔜</p>
-      <p>
-        <a href="https://github.com/Arjun2066/IDEA-COMPO">View Repository</a>
-      </p>
-    </td>
-  </tr>
+
+ 
+<tr>
+  <td width="33%" valign="top">
+    <h3 align="center">📝 NotesApp</h3>
+    <p>A simple web-based note-taking application to create, manage, and organize notes with an easy-to-use interface.</p>
+    <p><b>Tech Stack:</b> HTML • CSS • JavaScript</p>
+    <p><b>Status:</b> Completed ✅</p>
+    <p align="center">
+      <a href="https://github.com/Arjun2066/DEV-PROJECTS/tree/main/NOTESAPP">View Repository</a> •
+      <a href="https://justnote-azure.vercel.app/">Live Demo</a>
+    </p>
+  </td>
+
+  <td width="33%" valign="top">
+    <h3 align="center">🎨 Clone-X</h3>
+    <p>A frontend project focused on recreating modern website interfaces, responsive layouts, and animations, inspired by developer platforms like Render.</p>
+    <p><b>Tech Stack:</b> HTML • CSS • JavaScript</p>
+    <p><b>Status:</b> Completed ✅</p>
+    <p align="center">
+      <a href="https://github.com/Arjun2066/clone_x">View Repository</a> •
+      <a href="https://backend-glitch.github.io/clone_x/">Live Demo</a>
+    </p>
+  </td>
+
+
+</tr>
+
 </table>
 
 <br/>
