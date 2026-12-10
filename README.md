@@ -9,11 +9,35 @@
 </p>
 
 
+
 <p align="center">
   <img src="arjun-verma-github-banner.svg"
        alt="Arjun Verma - Software Developer"
        width="100%">
 </p>
+
+ <a href="https://neomjs.com/badges/arjun2066-221595948/">
+  <img src="https://neomjs.com/badges/arjun2066-221595948/card.svg" alt="Neo.mjs Contributor Card"/>
+</a>
+
+<a href="https://neomjs.com/badges/arjun2066-221595948/">
+  <img src="https://neomjs.com/badges/arjun2066-221595948/plate.svg" alt="Neo.mjs Contributor Plate"/>
+</a>
+
+<a href="https://neomjs.com/badges/arjun2066-221595948/">
+  <img src="https://neomjs.com/badges/arjun2066-221595948/medal.svg" alt="Neo.mjs Contributor Medal"/>
+</a>
+
+<!-- 2. One-line tagline + 3 key badges -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Merged_PRs-5%2B-brightgreen?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Open_Source-6%2B_repos-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Live_Projects-5%2B-success?style=for-the-badge" />
+</p>
+
+<!-- 3. "Currently Building" line (text, not badge-heavy) -->
+> 🔭 Currently building: **Local RAG with eval harness** · Learning: Rust, LLM systems
+
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=26&pause=1200&color=FFFFFF&center=true&vCenter=true&width=700&lines=Web+Developer.;Exploring+Backend.;Learning+Rust." alt="Typing Animation" />
