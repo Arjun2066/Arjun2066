@@ -419,7 +419,7 @@
 
   <p>
     📧 Email: <b>vineetaarjun123@gmail.com</b><br/>
-    💼 LinkedIn: <b>https://linkedin.com/in/arjun-verma-100a26393</b><br/>
+    💼 LinkedIn: <b>in/arjun-verma-1a0120387</b><br/>
     🚀 Leetcode : <b>https://leetcode.com/u/Arjunverma07/</b><br/>
    
   </p>
