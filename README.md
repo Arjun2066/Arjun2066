@@ -31,7 +31,10 @@
 </a>
 
 <!-- 2. One-line tagline + 3 key badges -->
+![Profile Views](https://komarev.com/ghpvc/?username=Arjun2066&color=00D9FF&style=for-the-badge)
+
 <p align="center">
+
   <img src="https://img.shields.io/badge/Merged_PRs-5%2B-brightgreen?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Open_Source-6%2B_repos-blue?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Live_Projects-5%2B-success?style=for-the-badge" />
