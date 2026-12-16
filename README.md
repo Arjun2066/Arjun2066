@@ -16,6 +16,8 @@
        width="100%">
 </p>
 
+[![Arjun2066's GitHub stats](https://gitshine.com/card/Arjun2066)](https://gitshine.com/stats/Arjun2066)
+
  <a href="https://neomjs.com/badges/arjun2066-221595948/">
   <img src="https://neomjs.com/badges/arjun2066-221595948/card.svg" alt="Neo.mjs Contributor Card"/>
 </a>
@@ -447,4 +449,4 @@
   />
 </p>
 
-[![Arjun2066's GitHub stats](https://gitshine.com/card/Arjun2066)](https://gitshine.com/stats/Arjun2066)
+
