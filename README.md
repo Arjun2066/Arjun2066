@@ -200,7 +200,7 @@
     <p><b>Status:</b> Completed ✅</p>
     <p align="center">
       <a href="https://github.com/Arjun2066/clone_x">View Repository</a> •
-      <a href="https://backend-glitch.github.io/clone_x/">Live Demo</a>
+      <a href="https://Arjun2066.github.io/clone_x/">Live Demo</a>
     </p>
   </td>
 
