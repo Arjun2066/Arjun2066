@@ -173,13 +173,13 @@
       <a href="https://github.com/Arjun2066/Gachaport">Source Code</a>
     </p>
   </td>
-  <td width="50%" valign="top">
-    <h3 align="center">🌊 FloodGuard AI</h3>
-    <p>An AI-powered flood monitoring and prediction project developed for the InnoHack hackathon.</p>
-    <p><b>Tech Stack:</b> Python • AI/ML</p>
-    <p><b>Status:</b> Hackathon Project 🏆</p>
+ <td width="50%" valign="top">
+    <h3 align="center">🔒 Local RAG Assistant</h3>
+    <p>A fully local document Q&amp;A pipeline with zero data leakage. Upload a PDF, ask a question, and get a grounded answer with source citations.</p>
+    <p><b>Tech Stack:</b> TypeScript • Hono • Ollama • ChromaDB • React</p>
+    <p><b>Status:</b> In Progress 🚧</p>
     <p align="center">
-      <a href="https://github.com/Arjun2066/Innohack_hackathon">Source Code</a>
+      <a href="https://github.com/Arjun2066/local-rag-ts">Source Code</a>
     </p>
   </td>
 </tr>
