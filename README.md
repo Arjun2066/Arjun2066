@@ -446,6 +446,10 @@
   <i>"Consistency beats talent when talent doesn’t stay consistent."</i>
 </div>
 
+[![Daily Quote](https://vercel.app)](https://github.com/cheehwatang/github-readme-daily-quotes)
+
+
+
 <p align="center">
   <img
     src="https://capsule-render.vercel.app/api?type=waving&color=0:1E90FF,100:8A2BE2&height=180&section=footer&text=Thanks%20for%20visiting!&fontSize=30&fontColor=ffffff&fontAlignY=65"
