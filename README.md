@@ -31,15 +31,17 @@
 </a>
 
 <!-- 2. One-line tagline + 3 key badges -->
-![Profile Views](https://komarev.com/ghpvc/?username=Arjun2066&color=00D9FF&style=for-the-badge)
-![Daily Badge](https://vercel.app/?username=Arjun2066)
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Arjun2066&show_icons=true&theme=dark" alt="GitHub Stats" />
+</p>
 
 
 <p align="center">
-
-  <img src="https://img.shields.io/badge/Merged_PRs-5%2B-brightgreen?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Open_Source-6%2B_repos-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Live_Projects-5%2B-success?style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=Arjun2066&color=00D9FF&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/Merged_PRs-5%2B-brightgreen?style=for-the-badge" alt="Merged PRs" />
+  <img src="https://img.shields.io/badge/Open_Source-6%2B_repos-blue?style=for-the-badge" alt="Open Source" />
+  <img src="https://img.shields.io/badge/Live_Projects-5%2B-success?style=for-the-badge" alt="Live Projects" />
 </p>
 
 <!-- 3. "Currently Building" line (text, not badge-heavy) -->
@@ -441,12 +443,11 @@
 <!--  <img width="90%" src="https://github.com/DenverCoder1/github-readme-streak-stats/raw/master/docs/demo/rounded_box.svg" /> -->
 </div>
 
-<div align="center">
-  <h2>⚡ Quote</h2>
-  <i>"Consistency beats talent when talent doesn’t stay consistent."</i>
-</div>
-
-[![Daily Quote](https://vercel.app)](https://github.com/cheehwatang/github-readme-daily-quotes)
+<p align="center">
+  <a href="https://github.com/PiyushSuthar/github-readme-quotes">
+    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Readme Quotes" />
+  </a>
+</p>
 
 
 
