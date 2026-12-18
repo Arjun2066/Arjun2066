@@ -32,6 +32,8 @@
 
 <!-- 2. One-line tagline + 3 key badges -->
 ![Profile Views](https://komarev.com/ghpvc/?username=Arjun2066&color=00D9FF&style=for-the-badge)
+![Daily Badge](https://vercel.app/?username=Arjun2066)
+
 
 <p align="center">
 
