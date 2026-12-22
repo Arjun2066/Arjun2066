@@ -34,6 +34,9 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Arjun2066&show_icons=true&theme=dark" alt="GitHub Stats" />
+   <img src="swoc-season7-badge-Arjun2066.png"
+       alt="SWOC Season 7 Contributor Badge"
+       width="200" height="300" />
 </p>
 
 
