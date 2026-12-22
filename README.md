@@ -407,6 +407,21 @@
   
 </table>
 
+---
+## ❄️ Open Source Achievements
+
+<p align="center">
+  <img src="swoc-season7-badge-Arjun2066.png"
+       alt="SWOC Season 7 Contributor Badge"
+       width="250" />
+</p>
+
+<p align="center">
+  <b>Social Winter of Code (SWOC) Season 7</b><br>
+  Open Source Contributor
+</p>
+
+---
 <br/>
 
 <p align="center">
