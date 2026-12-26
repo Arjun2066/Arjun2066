@@ -42,14 +42,6 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Arjun2066&show_icons=true&theme=dark"
        alt="GitHub Stats" />
-</p>
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/Arjun2066/Arjun2066/main/chibi-banner%20(1).gif"
-    alt="My animated Chibi World banner"
-    width="100%"
-  />
-</p>
 
 ![My animated Chibi World banner](https://raw.githubusercontent.com/Arjun2066/Arjun2066/main/chibi-banner%20(1).gif)
 
