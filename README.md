@@ -40,11 +40,17 @@
 <!-- 2. One-line tagline + 3 key badges -->
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Arjun2066&show_icons=true&theme=dark"
-       alt="GitHub Stats" />
-
-![My animated Chibi World banner](https://raw.githubusercontent.com/Arjun2066/Arjun2066/main/chibi-banner%20(1).gif)
-
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Arjun2066&show_icons=true&theme=dark"
+    alt="GitHub Stats"
+    width="48%"
+  />
+  <img
+    src="https://raw.githubusercontent.com/Arjun2066/Arjun2066/main/chibi-banner%20(1).gif"
+    alt="Animated Chibi World"
+    width="48%"
+  />
+</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Arjun2066&color=00D9FF&style=for-the-badge" alt="Profile Views" />
