@@ -16,6 +16,13 @@
        width="100%">
 </p>
 
+<p align="center">
+  <img src="https://chibi-world-sand.vercel.app/api/chibi?char=coder&theme=transparent&ledge=line&speed=normal&text=Happy" width="175" alt="Coder Chibi" />
+  <img src="https://chibi-world-sand.vercel.app/api/chibi?char=gamer&theme=transparent&ledge=line&speed=normal&text=New" width="175" alt="Gamer Chibi" />
+  <img src="https://chibi-world-sand.vercel.app/api/chibi?char=cozy&theme=transparent&ledge=line&speed=normal&text=Year" width="175" alt="Cozy Chibi" />
+  <img src="https://chibi-world-sand.vercel.app/api/chibi?char=mascot&theme=transparent&ledge=line&speed=normal&text=2027" width="175" alt="Mascot Chibi" />
+</p>
+
 [![Arjun2066's GitHub stats](https://gitshine.com/card/Arjun2066)](https://gitshine.com/stats/Arjun2066)
 
  <a href="https://neomjs.com/badges/arjun2066-221595948/">
