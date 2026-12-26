@@ -43,12 +43,12 @@
   <img
     src="https://github-stats-extended.vercel.app/api?username=Arjun2066&show_icons=true&theme=dark"
     alt="GitHub Stats"
-    width="55%"
+    height="260"
   />
   <img
     src="https://raw.githubusercontent.com/Arjun2066/Arjun2066/main/chibi-banner%20(1).gif"
     alt="Animated Chibi"
-    width="35%"
+    height="260"
   />
 </p>
 
