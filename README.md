@@ -40,11 +40,18 @@
 <!-- 2. One-line tagline + 3 key badges -->
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Arjun2066&show_icons=true&theme=dark" alt="GitHub Stats" />
-   <img src="swoc-season7-badge-Arjun2066.png"
-       alt="SWOC Season 7 Contributor Badge"
-       width="200" height="300" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Arjun2066&show_icons=true&theme=dark"
+       alt="GitHub Stats" />
 </p>
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/Arjun2066/Arjun2066/main/chibi-banner%20(1).gif"
+    alt="My animated Chibi World banner"
+    width="100%"
+  />
+</p>
+
+![My animated Chibi World banner](https://raw.githubusercontent.com/Arjun2066/Arjun2066/main/chibi-banner%20(1).gif)
 
 
 <p align="center">
