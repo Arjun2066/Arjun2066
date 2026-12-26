@@ -41,14 +41,14 @@
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=Arjun2066&show_icons=true&theme=dark"
+    src="https://github-stats-extended.vercel.app/api?username=Arjun2066&show_icons=true&theme=dark"
     alt="GitHub Stats"
-    width="48%"
+    width="55%"
   />
   <img
     src="https://raw.githubusercontent.com/Arjun2066/Arjun2066/main/chibi-banner%20(1).gif"
-    alt="Animated Chibi World"
-    width="48%"
+    alt="Animated Chibi"
+    width="35%"
   />
 </p>
 
