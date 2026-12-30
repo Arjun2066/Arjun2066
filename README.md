@@ -436,6 +436,17 @@
   Open Source Contributor
 </p>
 
+<p align="center">
+  <img src="hackerrank-orchestrate-february27-badge.gif"
+       alt="Hackerank Badge"
+       width="250" />
+</p>
+
+<p align="center">
+  <b>Hacker rank Orchestra feb 2027 edition</b><br>
+  HackerRank
+</p>
+
 ---
 <br/>
 
